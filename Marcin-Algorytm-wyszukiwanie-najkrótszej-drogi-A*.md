@@ -37,11 +37,12 @@ Używamy kiedy możemy poruszać się w każdym możliwym kierunku ( to chyba ro
 -------------------------------------------------------------------------------------------------------------------------
 PRZYKŁADOWA IMPLEMENTACJA W PSEUDOKODZIE 
 
+***
+
 
  function A*(start,goal)
 
      closedset := the empty set                 % Zbiór wierzchołków przejrzanych.
-
      openset := set containing the initial node % Zbiór wierzchołków nie odwiedzonych.
      g_score[start] := 0                        % Długość optymalnej trasy.
      while openset is not empty
@@ -74,9 +75,10 @@ PRZYKŁADOWA IMPLEMENTACJA W PSEUDOKODZIE
      else
          return the empty path
 		 
--------------------------------------------------------------------------------------------------------------------------
 
-UŻYWANE MATERIAŁY I WIĘCEJ INFORMAJCI ::
+***
+
+
 https://en.wikipedia.org/wiki/A*_search_algorithm
 https://www.geeksforgeeks.org/a-search-algorithm/
 https://pl.wikipedia.org/wiki/Algorytm_A*
