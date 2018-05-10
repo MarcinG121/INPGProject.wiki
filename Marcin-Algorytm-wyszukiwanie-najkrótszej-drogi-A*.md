@@ -39,6 +39,7 @@ PRZYKŁADOWA IMPLEMENTACJA W PSEUDOKODZIE
 
 
  function A*(start,goal)
+
      closedset := the empty set                 % Zbiór wierzchołków przejrzanych.
      openset := set containing the initial node % Zbiór wierzchołków nie odwiedzonych.
      g_score[start] := 0                        % Długość optymalnej trasy.
