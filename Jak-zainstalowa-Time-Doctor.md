@@ -5,5 +5,6 @@ Następnie należy utworzy konto i zintegrowac z Trello nie jest to nic trudnego
 ***
 
 Dzięki temu każdy będzie wiedział ile czasu spędził w pracy ile czasu zespół poświęcił na dane zadanie itp. itd.
+
 Tutaj macie pokazowy link co potrafi ta aplikacja 5 minut:
 https://www.youtube.com/watch?v=NhQ10QT-lw4
