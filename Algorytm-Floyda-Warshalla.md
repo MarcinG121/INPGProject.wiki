@@ -7,7 +7,7 @@ wierzchołek u, to jest ona połączeniem najkrótszych ścieżek pomiędzy wier
 działania algorytmu inicjowana jest tablica długości najkrótszych ścieżek, tak że dla każdej pary wierzchołków (v1,v2) 
 ich odległość wynosi:
 
-    d [ v 1 , v 2 ] = { 0, gdy   v1 = v2 
+    d[v1, v2] = { 0, gdy   v1 = v2 
                         w(v1, v2), gdy (v1, v2) ∈ E 
                         +∞, gdy (v1, v2) ∉ E }
 
@@ -19,6 +19,7 @@ zmieniała się w trakcie działania programu). Po wykonaniu |V| takich kroków 
 
 Zapis w pseudokodzie:
 
+Dla grafu G i funkcji wagowej w otrzymamy tablicę d[v1][v2] odległości pomiędzy wierzchołkami v1 i v2.
 Floyd-Warshall(G,w)
 
 dla każdego wierzchołka v1 w V[G] wykonaj
